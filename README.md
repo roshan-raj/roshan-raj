@@ -1,65 +1,43 @@
-# Hello, folks! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" height="30px" />
-
-<div align="center">
-    <a href="https://github.com/roshan-raj">
-      <img alt="Programmer" src="https://img.shields.io/badge/Programmer-R31ED760.svg?&style=for-the-badge&logoColor=white&color=000000" />
-    </a>
-    <a href="https://github.com/roshan-raj">
-      <img alt="Data Analyst" src="https://img.shields.io/badge/Data%20Analyst-R31ED760.svg?&style=for-the-badge&logoColor=white&color=000000" />
-    </a>
-    <a href="https://github.com/roshan-raj">
-      <img alt="Gamer" src="https://img.shields.io/badge/Gamer-R31ED760.svg?&style=for-the-badge&logoColor=white&color=000000" />
-    </a>
-</div>
-
-<hr>
-
-**Languages and Tools:** 
-<p>
-  <a href="https://github.com/roshan-raj">
-    <img width="55%" align="right" alt="Roshan's github stats" src="https://github-readme-stats.vercel.app/api?username=roshan-raj&show_icons=true&hide_border=true&theme=chartreuse-dark&bg_color=020012&count_private=true" />
-  </a>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/nodejs/nodejs-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/javascript/javascript-ar21.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/python/python-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/numpy/numpy-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/jupyter/jupyter-ar21.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/sqlite/sqlite-ar21.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/nginx/nginx-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/redis/redis-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/docker/docker-ar21.svg"></code>
-</p>
-
-<hr>
-
-**Stack Overflow**
-<p>
-<a href="https://stackoverflow.com/users/8496328/roshan-raj">
-  <img src="https://stackoverflow.com/users/flair/8496328.png?theme=dark" width="200" height="60">
-</a>
-</p>
-<hr>
-
-**Get in touch with me here**<br>
-<p align="center>
-
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/_roshan_raj)](https://twitter.com/_roshan_raj)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/roshan139154/)](https://www.linkedin.com/in/roshan139154/)
-[![Facebook  Badge](https://img.shields.io/badge/Facebook-%231877F2.svg?&style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/roshan.raj.3720)
-[![Spotify Badge](https://img.shields.io/badge/Spotify-%231ED760.svg?&style=flat-square&logo=spotify&logoColor=white)](https://open.spotify.com/user/vis5vf1trjc4e3m78nps0ufci)
-[![Steam Badge](https://img.shields.io/badge/Steam-R31ED760.svg?&style=flat-square&logo=steam&logoColor=white&color=000000)](https://steamcommunity.com/id/RoTheLegend/)
-[![Instagram Badge](https://img.shields.io/badge/Instagram-R31ED760.svg?&style=flat-square&logo=instagram&logoColor=white&color=F77737)](https://www.instagram.com/roshan_raj7/)
-
-</p>
-<hr>
-
-⭐️ From [Roshan Raj](https://github.com/roshan-raj) 
+<h1 align="center">Hey, I'm Roshan 👋</h1>
+ 
 <p align="center">
-  <img alt="ViewCount" src="https://visitor-badge.laobi.icu/badge?page_id=roshan-raj.visitor-badge" />
+  Technical Lead at Koch · Bengaluru 🇮🇳 · I build serverless backends on AWS
 </p>
+ 
+<p align="center">
+  <a href="https://roshansidequest.com"><img src="https://img.shields.io/badge/roshansidequest.com-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/roshan139154/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/_roshan_raj"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://stackoverflow.com/users/8496328/roshan-raj"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://steamcommunity.com/id/RoTheLegend/"><img src="https://img.shields.io/badge/Steam-171A21?style=flat-square&logo=steam&logoColor=white" alt="Steam" /></a>
+</p>
+ 
+---
+ 
+### 🧑‍💻 About me
+ 
+- 🛠️ ~7 years building backends with **Node.js, TypeScript and AWS serverless**
+- 🏢 Tech Lead at **Koch** (2023 – now), previously at **Torry Harris**
+- 🏋️ Side quest: **[SquadFit](https://squadfit.roshansidequest.com)**, a gym tracker for my friend squad, with an MCP server so AI assistants can log and read workouts
+- 🎮 Gamer when I'm not shipping
+ 
+### 🧰 Tech stack
+ 
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,aws,python,mongodb,mysql,sqlite,redis,docker,nginx,githubactions&theme=dark" alt="Tech stack" />
+</p>
+ 
+### 📊 GitHub stats
+ 
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=roshan-raj&show_icons=true&hide_border=true&count_private=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshan-raj&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+</p>
+ 
+<p>
+  <img src="https://streak-stats.demolab.com?user=roshan-raj&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+</p>
+ 
+---
+ 
+<p align="center"><sub>Always up for a chat about serverless, side projects or games ✌️</sub></p>
