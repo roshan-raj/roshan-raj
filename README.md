@@ -31,7 +31,6 @@
  
 <p>
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=roshan-raj&show_icons=true&hide_border=true&count_private=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshan-raj&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
 </p>
  
 <p>
